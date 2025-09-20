@@ -1,0 +1,46 @@
+22:37:45 **** Incremental Build of configuration Debug for project HSI_Measurement ****
+make -j32 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:27:44: error: 'RCC_CFGR_REG_OFFSET' undeclared (first use in this function); did you mean 'RCC_CFGR_OFFSET'?
+   27 | #define RCC_CFGR_REG_ADDR (RCC_BASE_ADDR + RCC_CFGR_REG_OFFSET)
+      |                                            ^~~~~~~~~~~~~~~~~~~
+../Src/main.c:31:33: note: in expansion of macro 'RCC_CFGR_REG_ADDR'
+   31 |         uint32_t *pRccCfgrReg = RCC_CFGR_REG_ADDR;
+      |                                 ^~~~~~~~~~~~~~~~~
+../Src/main.c:27:44: note: each undeclared identifier is reported only once for each function it appears in
+   27 | #define RCC_CFGR_REG_ADDR (RCC_BASE_ADDR + RCC_CFGR_REG_OFFSET)
+      |                                            ^~~~~~~~~~~~~~~~~~~
+../Src/main.c:31:33: note: in expansion of macro 'RCC_CFGR_REG_ADDR'
+   31 |         uint32_t *pRccCfgrReg = RCC_CFGR_REG_ADDR;
+      |                                 ^~~~~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j32 all" terminated with exit code 2. Build might be incomplete.
+22:40:03 **** Incremental Build of configuration Debug for project HSI_Measurement ****
+make -j32 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:27:27: warning: initialization of 'uint32_t *' {aka 'long unsigned int *'} from 'long unsigned int' makes pointer from integer without a cast [-Wint-conversion]
+   27 | #define RCC_CFGR_REG_ADDR (RCC_BASE_ADDR + RCC_CFGR_REG_OFFSET)
+      |                           ^
+../Src/main.c:31:33: note: in expansion of macro 'RCC_CFGR_REG_ADDR'
+   31 |         uint32_t *pRccCfgrReg = RCC_CFGR_REG_ADDR;
+      |                                 ^~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "HSI_Measurement.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/tjcanro/STM32CubeIDE/MCUCourse/HSI_Measurement/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="HSI_Measurement.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: HSI_Measurement.elf
+ 
+arm-none-eabi-size  HSI_Measurement.elf 
+arm-none-eabi-objdump -h -S HSI_Measurement.elf  > "HSI_Measurement.list"
+   text	   data	    bss	    dec	    hex	filename
+    808	      0	   1568	   2376	    948	HSI_Measurement.elf
+Finished building: default.size.stdout
+ 
+Finished building: HSI_Measurement.list
+ 
+22:40:17 **** Incremental Build of configuration Debug for project HSI_Measurement ****
+make -j32 all 
+arm-none-eabi-size  HSI_Measurement.elf 
+   text	   data	    bss	    dec	    hex	filename
+    808	      0	   1568	   2376	    948	HSI_Measurement.elf
+Finished building: default.size.stdout
+ 

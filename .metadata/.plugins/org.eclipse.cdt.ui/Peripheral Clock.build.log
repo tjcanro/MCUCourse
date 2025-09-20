@@ -1,0 +1,10 @@
+21:53:57 **** Incremental Build of configuration Debug for project Peripheral Clock ****
+make -j32 all 
+arm-none-eabi-size  Peripheral\ Clock.elf 
+   text	   data	    bss	    dec	    hex	filename
+    756	      0	   1568	   2324	    914	Peripheral Clock.elf
+Finished building: default.size.stdout
+ 
+
+21:53:58 Build Finished. 0 errors, 0 warnings. (took 74ms)
+

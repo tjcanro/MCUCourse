@@ -1,0 +1,17 @@
+2025-07-31 08:19:39,503 [INFO] WebApp:194 - Connection lost
+2025-07-31 21:33:27,846 [INFO] WebApp:191 - Connection restablished
+2025-07-31 21:36:47,474 [INFO] MainUpdater:2872 - connection check result : 10
+2025-07-31 21:36:47,613 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2025-07-31 21:36:47,614 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2025-07-31 21:36:47,614 [INFO] FinderPluginLoader:96 - Searching for filters in installed packs
+2025-07-31 21:36:48,266 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2025-07-31 21:36:48,267 [INFO] DetailPanel:341 - Set advertising image to /home/tjcanro/STM32Cube/Repository//en.2400x1350px.jpeg
+2025-07-31 21:36:50,832 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2025-07-31 21:36:50,857 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2025-07-31 21:36:50,857 [INFO] DetailPanel:341 - Set advertising image to /home/tjcanro/STM32Cube/Repository//en.2400x1350px.jpeg
+2025-07-31 21:36:57,921 [INFO] ApiDb:581 - Connected to CubeFinder SQLite database (/home/tjcanro/.stmcufinder/plugins/mcufinder/mcu/cube-finder-db.db)
+2025-07-31 21:37:35,053 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2025-07-31 21:37:35,054 [INFO] ApiDb:448 - Save user favorites file /home/tjcanro/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-07-31 21:37:35,054 [INFO] ApiDb:452 - User favorites MCUs=[]
+2025-07-31 21:37:35,054 [INFO] ApiDb:448 - Save user favorites file /home/tjcanro/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-07-31 21:37:35,054 [INFO] ApiDb:452 - User favorites Boards=[]
